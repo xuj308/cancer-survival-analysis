@@ -1,0 +1,4 @@
+model,n_features,n_train,n_test,final_train_loss,final_test_c_index,best_test_c_index,best_epoch
+Model_A_Clinical,3,1549,388,6.5383,0.6347,0.6352,230
+Model_B_Gene_Top500,500,1549,388,5.6955,0.5908,0.6205,14
+Model_C_Fusion_Clin_Gene,503,1549,388,5.6848,0.6069,0.623,7
